@@ -6,10 +6,10 @@ An interactive Power BI dashboard that analyzes Uber ride bookings: completed vs
 
 ## Dashboard preview
 **Home page**
-![Home page](screenshots/home-page.png)
+![Home page](Screenshots/home-page.png)
 
 **Overview page**
-![Overview page](screenshots/overview-page.png)
+![Overview page](Screenshots/overview-page.png)
 
 ## Key numbers shown in the dashboard
 | Metric | Value |
